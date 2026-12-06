@@ -1,0 +1,466 @@
+PROCEDURE: Obtention de la Carte d'Identite Nationale (CIN) - Premiere demande
+SOURCE: Ministere de l'Interieur Tunisien - Direction Generale de la Surete Nationale
+CATEGORIE: Documents d'identite
+MOTS_CLES: CIN, carte identite, carte nationale, identite, premiere fois
+
+La CIN est obligatoire pour tout Tunisien des 18 ans. Elle est delivree gratuitement a l'arrondissement de police du domicile.
+
+DOCUMENTS REQUIS (Premiere demande) :
+1. Extrait de naissance recent (moins de 3 mois) - a demander a votre commune de naissance
+2. Certificat de residence recent (moins de 3 mois) - delivre par le delegue de quartier (Omda)
+3. 2 photos d'identite recentes (4x4 cm, fond blanc, tete decouverte)
+4. Formulaire de demande CIN - disponible sur place au bureau
+
+OU SE RENDRE :
+- Arrondissement de police de votre circonscription (selon votre adresse)
+- A Tunis-centre : Arrondissement de l'Avenue de France ou Bab Bnet
+- Verifiez votre arrondissement sur : interieur.gov.tn
+
+DELAIS : 15 a 30 jours (premiere demande)
+COUT : Gratuit
+HORAIRES : Lundi-Vendredi 8h-12h et 14h-17h (presenter le matin de preference)
+
+CONSEILS PRATIQUES :
+- Preparez des photocopies de tous les documents avant de vous rendre au bureau
+- L'Omda (delegue de quartier) est souvent disponible sans rendez-vous le matin
+
+---
+
+PROCEDURE: Renouvellement de la Carte d'Identite Nationale (CIN) - Cas general et cas par profil
+SOURCE: Ministere de l'Interieur Tunisien - Direction Generale de la Surete Nationale
+CATEGORIE: Documents d'identite
+MOTS_CLES: CIN renouvellement, renouveler CIN, carte identite expiree, perte CIN, vol CIN, CIN etudiant, CIN salarie, CIN travailleur, CIN chomeur
+
+DOCUMENTS DE BASE OBLIGATOIRES POUR TOUT RENOUVELLEMENT :
+1. Ancienne CIN (meme expiree) OU declaration de perte/vol signee par l'arrondissement de police
+2. Extrait de naissance recent (moins de 3 mois)
+3. 2 photos d'identite recentes (4x4 cm, fond blanc, tete decouverte, sans lunettes)
+4. Timbre fiscal de 3 DT (a acheter au bureau de poste PTT ou recette des finances)
+5. Formulaire de demande de renouvellement CIN (disponible sur place au bureau)
+
+DOCUMENT SUPPLEMENTAIRE SELON VOTRE SITUATION PROFESSIONNELLE :
+Cette piece supplementaire prouve votre situation actuelle et est exigee par l'arrondissement.
+
+CAS 1 - ETUDIANT EN UNIVERSITE PUBLIQUE (faculte etatique) :
+-> Attestation de presence / certificat d'inscription universitaire de l'annee en cours
+-> Document delivre par le secretariat de votre faculte
+-> PAS besoin de legalisation pour les universites publiques (le cachet officiel de la faculte suffit)
+
+CAS 2 - ETUDIANT EN UNIVERSITE PRIVEE / ECOLE PRIVEE :
+-> Attestation de presence / certificat d'inscription de votre etablissement
+-> OBLIGATOIREMENT legalisee au bureau de controle des actes (municipalite ou arrondissement)
+-> La legalisation coute 1 DT et se fait sur place en quelques minutes
+-> Sans legalisation, le document d'un etablissement prive n'est pas accepte
+
+CAS 3 - SALARIE (secteur prive ou public) :
+-> Attestation de travail recente (moins de 3 mois) delivree par votre employeur
+-> OU dernier bulletin de salaire original
+-> Le document doit etre sur papier en-tete de l'entreprise avec cachet et signature du responsable RH
+
+CAS 4 - FONCTIONNAIRE (administration publique) :
+-> Attestation administrative delivree par votre service des ressources humaines
+-> Avec cachet officiel de l'administration
+
+CAS 5 - INDEPENDANT / AUTO-ENTREPRENEUR :
+-> Carte professionnelle OU patente OU extrait du registre du commerce
+-> OU attestation APII si auto-entrepreneur enregistre
+
+CAS 6 - SANS EMPLOI / CHOMEUR :
+-> Certificat de residence recent (moins de 3 mois) delivre par l'Omda
+-> Aucun autre justificatif professionnel requis dans ce cas
+
+OU SE RENDRE :
+- Arrondissement de police de votre circonscription (selon votre adresse de residence)
+- Tunis-centre : Arrondissement de l'Avenue de France ou Bab Bnet
+- Verifiez votre arrondissement exact sur : interieur.gov.tn
+
+OU ACHETER LE TIMBRE FISCAL DE 3 DT :
+- Bureau de poste PTT le plus proche
+- Recette des finances (tresorerie) de votre region
+- Certains arrondissements ont un guichet de timbres sur place (se renseigner avant)
+
+OU FAIRE LA LEGALISATION (pour etudiants prive) :
+- Bureau de controle des actes de la municipalite de votre domicile
+- Arrondissement de police (certains proposent ce service)
+- Cout : 1 DT par document
+
+DELAIS :
+- Renouvellement standard : 7 a 15 jours ouvrables
+- Un recepisse vous est remis immediatement - il fait office de CIN provisoire pendant l'attente
+
+COUT TOTAL :
+- 3 DT (timbre fiscal uniquement)
+- 1 DT supplementaire si legalisation necessaire (etudiant prive)
+- Total maximum : 4 DT
+
+HORAIRES ARRONDISSEMENT : Lundi-Vendredi 8h-12h et 14h-17h (preferez le matin pour eviter l'attente)
+
+CONSEILS IMPORTANTS :
+- Preparez des photocopies (2 exemplaires) de TOUS les documents avant de partir
+- Le recepisse delivre immediatement est valable comme piece d'identite provisoire
+- En cas de perte : signalez d'abord a l'arrondissement, obtenez le proces-verbal de perte avant de constituer le dossier
+- Verifiez votre situation (etudiant prive ou public) car l'oubli de la legalisation oblige a revenir
+
+---
+
+PROCEDURE: Renouvellement / Obtention du Passeport Tunisien
+SOURCE: Ministere de l'Interieur - Direction des Passeports et de l'Immigration
+CATEGORIE: Documents de voyage
+MOTS_CLES: passeport, voyage, international, renouveler passeport, obtenir passeport
+
+Le passeport tunisien est biometrique, valable 7 ans (adulte) et 5 ans (mineur).
+
+DOCUMENTS REQUIS (Adulte) :
+1. CIN valide - original + 2 photocopies
+2. Extrait de naissance recent (moins de 6 mois)
+3. 2 photos d'identite biometriques recentes (fond blanc, 4x4 cm)
+4. Formulaire de demande de passeport - rempli sur place ou en ligne
+5. Recu de paiement des droits : 45 DT (adulte)
+6. Ancien passeport si renouvellement
+
+DOCUMENTS SUPPLEMENTAIRES pour MINEURS :
+- Presence obligatoire du tuteur legal avec sa CIN
+- Livret de famille
+- Autorisation parentale (si les deux parents ne sont pas presents)
+- Droit : 20 DT
+
+CAS URGENT (Voyage medical ou convocation officielle sous 72h) :
+- Justificatif urgent (lettre medicale, billet d'avion, convocation)
+- Surtaxe d'urgence : +30 DT
+- Delai reduit : 3 a 7 jours
+
+OU SE RENDRE :
+- Bureau des passeports de votre gouvernorat
+- Tunis : Centre des Passeports, Centre Urbain Nord (CUN), Av. Othman Ibn Affan
+- Rendez-vous conseille via : e-passeport.interieur.gov.tn
+
+DELAIS : 21 a 45 jours (standard) / 3 a 7 jours (urgent avec justificatif)
+COUT : 45 DT adulte / 20 DT mineur / +30 DT urgence
+
+OU PAYER LES 45 DT :
+- A la recette des finances (tresorerie) de votre gouvernorat avant de deposer le dossier
+- Conservez imperativement le recu de paiement original
+
+CONSEILS :
+- Verifiez que votre extrait de naissance est bien en cours de validite (moins de 6 mois)
+- Les photos doivent etre conformes aux normes ICAO (regard droit, pas de lunettes, fond blanc)
+- Conservez TOUJOURS votre recepisse de depot
+
+---
+
+PROCEDURE: Orientation et Inscription Universitaire apres le Baccalaureat
+SOURCE: Ministere de l'Enseignement Superieur et de la Recherche Scientifique Tunisien
+CATEGORIE: Education et Universite
+MOTS_CLES: universite, inscription, orientation, bac, bacheliers, fac, licence
+
+Le processus est entierement gere en ligne via la plateforme nationale orientation.tn
+
+ETAPES DANS L'ORDRE :
+1. Obtenir vos resultats du baccalaureat sur bac.edunet.tn
+2. Vous connecter sur www.orientation.tn avec votre numero de candidat + date de naissance
+3. Saisir vos voeux par ordre de preference (maximum 10 filieres/etablissements)
+4. Attendre les resultats de la 1ere deliberation (environ 1 mois apres le bac)
+5. Accepter ou refuser l'orientation dans les 48h (delai strict !)
+6. En cas de refus : attendre la 2eme deliberation ou soumettre un recours
+7. Apres acceptation : s'inscrire physiquement dans l'etablissement
+
+DOCUMENTS POUR L'INSCRIPTION PHYSIQUE :
+1. Resultat d'orientation imprime depuis orientation.tn
+2. Releve de notes du baccalaureat (original + 2 copies certifiees conformes)
+3. Diplome du bac ou attestation de reussite provisoire
+4. CIN valide (original + 2 copies)
+5. Extrait de naissance recent
+6. 4 photos d'identite recentes
+7. Certificat medical d'aptitude (delivre par un medecin agree)
+8. Recu de paiement des droits d'inscription (varie selon etablissement : 0 a 150 DT)
+
+DATES IMPORTANTES :
+- Saisie des voeux : 2 a 3 semaines apres publication des resultats
+- 1ere deliberation : fin juillet
+- Inscriptions physiques : fin aout a mi-septembre
+- Ne ratez JAMAIS la fenetre de 48h pour accepter/refuser
+
+CONSEILS STRATEGIQUES :
+- Mettez au moins 7-8 voeux varies, pas uniquement les filieres tres demandees
+- Consultez les notes minimales d'admission des annees precedentes sur orientation.tn
+- Preparez votre dossier complet avant les resultats pour eviter la pression
+
+---
+
+PROCEDURE: Demande de Carte de Soins CNAM
+SOURCE: Caisse Nationale d'Assurance Maladie (CNAM) - cnam.nat.tn
+CATEGORIE: Sante et Assurance
+MOTS_CLES: CNAM, carte soins, assurance maladie, sante, remboursement, medecin
+
+La carte CNAM permet de beneficier de soins medicaux rembourses dans les structures conventionnees.
+
+BENEFICIAIRES :
+- Salaries du secteur prive affilies a la CNSS
+- Fonctionnaires affilies a la CNRPS
+- Retraites et leurs ayants droit
+- Etudiants (carte distincte via l'etablissement universitaire)
+
+DOCUMENTS POUR SALARIE :
+1. Formulaire CNAM (disponible en agence ou sur cnam.nat.tn)
+2. Attestation de travail recente (moins de 3 mois) OU dernier bulletin de salaire
+3. CIN valide (original + copie)
+4. 1 photo d'identite recente
+5. Pour le conjoint : acte de mariage + sa CIN
+6. Pour les enfants : extrait de naissance de chaque enfant + certificat de scolarite (si plus de 16 ans)
+
+DOCUMENTS POUR ETUDIANT :
+1. Certificat d'inscription universitaire de l'annee en cours
+2. CIN ou carte d'etudiant
+3. 1 photo d'identite
+
+OU SE RENDRE : Agence regionale CNAM de votre gouvernorat
+DELAIS : Immediat a 48h selon l'agence
+COUT : Gratuit
+RENOUVELLEMENT : Annuel, a partir de janvier
+
+CONSEIL : Verifiez que votre employeur paie bien vos cotisations CNSS, sinon la carte peut etre refusee.
+
+---
+
+PROCEDURE: Creation d'une Auto-Entreprise (Regime simplifie)
+SOURCE: Agence de Promotion de l'Industrie et de l'Innovation (APII) - invest.gov.tn
+CATEGORIE: Entrepreneuriat et Business
+MOTS_CLES: auto-entreprise, startup, creer entreprise, registre commerce, APII, entrepreneur
+
+Depuis 2020, la creation est simplifiee au guichet unique APII - faisable en 1 journee.
+
+ETAPES SIMPLIFIEES :
+1. Verifier que votre activite est autorisee pour le regime auto-entrepreneur (liste sur apii.tn)
+2. Se rendre au guichet unique APII de votre region OU utiliser invest.gov.tn
+3. Remplir le formulaire de declaration d'activite
+4. Recevoir le numero d'immatriculation au registre du commerce (meme jour)
+5. S'inscrire a la CNSS dans les 30 jours suivants
+6. Ouvrir un compte bancaire professionnel (recommande mais non obligatoire au depart)
+
+DOCUMENTS REQUIS :
+1. CIN valide (original + 2 copies)
+2. Formulaire de declaration d'activite (fourni sur place)
+3. Justificatif de domicile recent (facture eau, electricite ou gaz - moins de 3 mois)
+4. Pour local commercial : contrat de bail ou attestation de domiciliation
+5. Diplomes ou certificats de qualification (uniquement pour activites reglementees)
+
+AVANTAGES :
+- Pas de capital minimum requis
+- Comptabilite simplifiee (registre des recettes suffisant)
+- Regime fiscal forfaitaire tres avantageux
+- GRATUIT pour les jeunes diplomes dans le cadre du programme AMAL
+
+COUT : 20 a 50 DT de frais d'enregistrement selon wilaya (gratuit programme AMAL)
+DELAI : Immatriculation le jour meme au guichet APII
+
+---
+
+PROCEDURE: Obtention du Permis de Conduire (Categorie B - Voiture)
+SOURCE: Ministere du Transport Tunisien - Direction Generale du Transport Terrestre
+CATEGORIE: Transport et Mobilite
+MOTS_CLES: permis conduire, code route, auto-ecole, permis B, conduite
+
+ETAPES DANS L'ORDRE :
+1. S'inscrire dans une auto-ecole agreee par le Ministere du Transport
+2. Suivre les cours de code de la route (minimum 30h theoriques)
+3. Passer l'examen du code de la route (QCM - 40 questions, seuil 32/40)
+4. Suivre les lecons de conduite pratique (minimum 20h)
+5. Passer l'examen pratique de conduite avec un inspecteur agree
+6. Deposer le dossier au Service Regional du Transport
+7. Retrait du permis definitif (permis probatoire 2 ans)
+
+DOCUMENTS POUR LE DOSSIER FINAL :
+1. CIN valide (original + 2 copies)
+2. Extrait de naissance recent
+3. Certificat medical d'aptitude physique et visuelle (medecin agree transport - liste sur transport.gov.tn)
+4. 4 photos d'identite recentes
+5. Attestation de reussite au code + a la conduite (delivree par l'auto-ecole)
+6. Formulaire de demande de permis
+7. Timbre fiscal d'environ 30 DT (a acheter au bureau de poste PTT ou recette des finances)
+
+AGE MINIMUM : 18 ans pour la categorie B
+
+COUT ESTIMATIF TOTAL :
+- Frais auto-ecole : 900 a 1500 DT selon region et etablissement
+- Frais administratifs : 30 a 50 DT
+
+DELAI ADMINISTRATIF : 21 a 30 jours apres depot du dossier
+
+CONSEIL : Choisissez une auto-ecole agreee (liste sur transport.gov.tn) - evitez les non-agreees.
+
+---
+
+PROCEDURE: Demande d'Extrait de Naissance
+SOURCE: Communes et Mairies Tunisiennes - Ministere de l'Interieur
+CATEGORIE: Etat Civil
+MOTS_CLES: extrait naissance, acte naissance, etat civil, naissance, certificat naissance
+
+L'extrait de naissance est exige dans presque toutes les demarches administratives tunisiennes.
+
+DOCUMENTS REQUIS :
+1. CIN du demandeur (ou tuteur legal pour un mineur)
+2. Si representant : procuration legalisee + CIN du representant
+
+OU SE RENDRE :
+- Commune (mairie) du lieu de naissance OBLIGATOIREMENT (pas celle du domicile)
+- Tunisiens nes a l'etranger : consulat tunisien competent
+- Certaines communes proposent le service en ligne sur communes.tn
+
+TYPES D'EXTRAITS :
+- Extrait simple : nom, prenom, date et lieu de naissance
+- Extrait integral : inclut filiation complete - souvent requis pour passeport et mariage
+
+DELAI : Immediat sur place / 3 a 7 jours par courrier
+COUT : Gratuit (timbre de 1 DT dans certaines communes)
+VALIDITE EXIGEE : 3 mois pour la plupart des demarches, 6 mois pour le passeport
+
+CONSEILS :
+- Demandez toujours 3 a 4 exemplaires en une seule visite (economisez des deplacements)
+- Verifiez quel type est requis (simple ou integral) avant de vous deplacer
+- Vous devez vous rendre a la commune de NAISSANCE et non de residence
+
+---
+
+PROCEDURE: Inscription sur les Listes Electorales (ISIE)
+SOURCE: Instance Superieure Independante pour les Elections (ISIE) - isie.tn
+CATEGORIE: Citoyennete et Droits civiques
+MOTS_CLES: elections, voter, liste electorale, ISIE, voter en Tunisie, inscription electorale
+
+CONDITIONS :
+- Nationalite tunisienne
+- 18 ans revolus au jour du scrutin
+- Jouissance des droits civils et politiques
+
+MODALITES D'INSCRIPTION :
+Option 1 - En ligne (plus rapide) : isie.tn avec votre numero de CIN
+Option 2 - En personne : bureaux regionaux ISIE ou communes agreees
+Option 3 - Application mobile officielle ISIE
+
+DOCUMENTS REQUIS : CIN valide uniquement (numero CIN suffit pour l'inscription en ligne)
+DELAI : Immediat en ligne / 1 jour en personne
+COUT : Gratuit
+VERIFICATION : Consultez votre statut sur isie.tn avec votre numero de CIN
+
+IMPORTANT : Les listes ferment 3 mois avant chaque scrutin - n'attendez pas.
+
+---
+
+PROCEDURE: Abonnement Internet Fixe - Fibre ou ADSL
+SOURCE: Operateurs homologues INT (Instance Nationale des Telecommunications)
+CATEGORIE: Telecommunications
+MOTS_CLES: internet, fibre, ADSL, Tunisie Telecom, Ooredoo, Orange, abonnement, wifi
+
+OPERATEURS DISPONIBLES EN TUNISIE :
+- Tunisie Telecom : reseau ADSL + Fibre Evolis (reseau le plus etendu)
+- Ooredoo Tunisie : Fibre + ADSL (bon rapport qualite/prix)
+- Orange Tunisie : Fibre + ADSL (zones urbaines principalement)
+
+DOCUMENTS REQUIS :
+1. CIN valide du souscripteur (original + copie)
+2. Justificatif de domicile recent (facture eau, electricite ou gaz - moins de 3 mois)
+3. Formulaire de souscription (en agence ou en ligne sur le site de l'operateur)
+
+ETAPES :
+1. Verifier la disponibilite de la fibre a votre adresse (simulateur sur site operateur)
+2. Choisir l'offre adaptee (ADSL si fibre non disponible)
+3. Deposer le dossier en agence ou via le site web
+4. Signer le contrat d'abonnement
+5. Attendre le technicien pour l'installation
+
+DELAIS D'INSTALLATION : ADSL 5-10 jours / Fibre 10-21 jours
+COUT MENSUEL ESTIMATIF (2024) :
+- ADSL 8 Mbps : 25-35 DT/mois
+- Fibre 100 Mbps : 50-70 DT/mois
+- Fibre 300 Mbps+ : 80-100 DT/mois
+
+---
+
+PROCEDURE: Demande d'Allocations Chomage - Programme AMI
+SOURCE: Ministere des Affaires Sociales / ANETI
+CATEGORIE: Social et Emploi
+MOTS_CLES: chomage, allocation, sans emploi, chercheur emploi, AMI, aide emploi, diplome
+
+CONDITIONS D'ELIGIBILITE :
+- Diplome de l'enseignement superieur (niveau Licence minimum)
+- Inscrit comme demandeur d'emploi a l'ANETI
+- Aucun revenu regulier
+- N'avoir pas deja beneficie du programme
+
+ETAPES :
+1. S'inscrire au bureau ANETI de votre region (presentez-vous avec vos diplomes)
+2. Obtenir l'attestation d'inscription ANETI
+3. Constituer le dossier AMI complet
+4. Deposer le dossier au bureau ANETI
+5. Recevoir la decision et l'aide si dossier accepte
+
+DOCUMENTS REQUIS :
+1. CIN valide
+2. Diplome de fin d'etudes (original + copie legalisee)
+3. Releves de notes universitaires
+4. Certificat de residence recent
+5. Extrait de naissance
+6. Attestation d'inscription ANETI
+7. RIB bancaire
+
+MONTANT : 300 DT/mois - duree maximale 12 mois
+
+---
+
+INFORMATIONS GENERALES: Ou acheter un timbre fiscal en Tunisie
+SOURCE: Direction Generale de la Comptabilite Publique et du Recouvrement - finances.gov.tn
+CATEGORIE: Informations pratiques
+MOTS_CLES: timbre fiscal, ou acheter timbre, recette des finances, poste, PTT, tresorerie
+
+Le timbre fiscal est requis pour de nombreuses demarches administratives tunisiennes.
+
+OU ACHETER UN TIMBRE FISCAL :
+1. Bureau de poste PTT (La Poste Tunisienne) - le plus accessible dans toutes les villes et villages
+2. Recette des finances (tresorerie regionale) de votre gouvernorat
+3. Certains arrondissements de police ont un guichet de vente de timbres sur place
+4. Certains kiosques agrees en face des administrations (se renseigner sur place)
+
+MONTANTS COURANTS DES TIMBRES FISCAUX :
+- CIN renouvellement : 3 DT
+- Passeport adulte : 45 DT (paye a la recette des finances, pas en timbre)
+- Permis de conduire : environ 30 DT
+- Legalisation de documents : 1 DT par document
+- Extrait de naissance : gratuit ou 1 DT selon commune
+
+HORAIRES PTT (La Poste Tunisienne) :
+- Lundi-Vendredi : 8h-18h (agences principales)
+- Samedi : 8h-12h (certaines agences)
+- Agences de proximite : 8h-14h en semaine
+
+CONSEIL : Le bureau de poste PTT est l'endroit le plus simple et rapide pour acheter un timbre fiscal - present dans tous les quartiers.
+
+---
+
+INFORMATIONS GENERALES: Ou faire legaliser un document en Tunisie
+SOURCE: Ministere de l'Interieur - Direction des Affaires Juridiques
+CATEGORIE: Informations pratiques
+MOTS_CLES: legalisation, legalisee, legaliser document, authentification, certifier, copie conforme
+
+La legalisation (ou certification conforme) est l'apposition d'un cachet officiel sur un document pour en authentifier la signature ou la conformite.
+
+OU FAIRE LEGALISER UN DOCUMENT :
+1. Bureau de controle des actes de votre municipalite (mairie) - le plus courant
+2. Arrondissement de police de votre circonscription - accepte certaines legalisations
+3. Notaire - pour les actes juridiques importants (plus cher)
+4. Certains consulats et ambassades (pour les documents destines a l'etranger)
+
+COUT : 1 DT par document (au bureau de controle des actes)
+
+DOCUMENTS QUI NECESSITENT SOUVENT UNE LEGALISATION :
+- Attestations d'etablissements prives (universite privee, ecole privee)
+- Copies de diplomes pour dossiers officiels
+- Procurations
+- Documents destines a des administrations etrangeres
+
+DOCUMENTS QUI NE NECESSITENT PAS DE LEGALISATION (cachet officiel suffisant) :
+- Attestations d'universites publiques tunisiennes
+- Documents delivres directement par une administration publique (commune, ministere, etc.)
+
+DELAI : Immediat dans la plupart des cas (quelques minutes)
+HORAIRES : Generalement Lundi-Vendredi 8h-13h (se renseigner selon la municipalite)
+
+CONSEIL : Apportez toujours l'original + une photocopie du document a legaliser.

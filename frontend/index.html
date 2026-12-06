@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ClarifAI — Démarches Administratives Tunisiennes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══════ SIDEBAR ═══════ -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <div class="logo-wrap">
+      <div class="logo-icon">✦</div>
+      <div>
+        <div class="logo-name">ClarifAI</div>
+        <div class="logo-sub">Démarches Tunisie 🇹🇳</div>
+      </div>
+    </div>
+  </div>
+
+  <button class="new-btn" onclick="newChat()">
+    <span>＋</span> Nouvelle conversation
+  </button>
+
+  <div class="section-label">Démarches rapides</div>
+  <nav class="proc-nav" id="procNav">
+    <div class="skeleton-item"></div>
+    <div class="skeleton-item"></div>
+    <div class="skeleton-item"></div>
+    <div class="skeleton-item"></div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="status-row" id="statusRow">
+      <span class="dot" id="statusDot"></span>
+      <span id="statusText">Connexion...</span>
+    </div>
+    <div class="powered">Groq · LLaMA 3.3 · ChromaDB</div>
+  </div>
+</aside>
+
+<!-- ═══════ MAIN ═══════ -->
+<main class="main" id="main">
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <button class="burger" onclick="toggleSidebar()">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="topbar-center">
+      <span class="topbar-name">ClarifAI</span>
+      <span class="topbar-badge">Bêta</span>
+    </div>
+    <div class="topbar-actions">
+      <!-- TTS toggle -->
+      <button class="icon-btn tts-toggle" id="ttsToggle" onclick="toggleTTS()" title="Activer/désactiver la lecture vocale">
+        <svg id="ttsIcon" width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M12 3C8.13 3 5 6.13 5 10v6c0 .55.45 1 1 1h1v-6c0-3.87 3.13-7 7-7s7 3.13 7 7v6h1c.55 0 1-.45 1-1v-6c0-3.87-3.13-7-7-7z" fill="currentColor"/>
+          <path d="M8 10c0-2.21 1.79-4 4-4s4 1.79 4 4v6H8v-6zM12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2z" fill="currentColor"/>
+        </svg>
+      </button>
+      <button class="icon-btn" onclick="clearChat()" title="Effacer la conversation">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Chat area -->
+  <div class="chat-area" id="chatArea">
+
+    <!-- Welcome -->
+    <div class="welcome" id="welcome">
+      <div class="welcome-blob blob1"></div>
+      <div class="welcome-blob blob2"></div>
+      <div class="welcome-blob blob3"></div>
+      <div class="welcome-content">
+        <div class="welcome-avatar">🌸</div>
+        <h1 class="welcome-title">Bonjour&nbsp;! Je suis <span class="grad">ClarifAI</span></h1>
+        <p class="welcome-sub">Votre assistante intelligente pour toutes vos démarches administratives en Tunisie.<br>Posez-moi n'importe quelle question — je vous guide pas à pas ✨</p>
+        <div class="chips">
+          <button class="chip" onclick="sendQ('Documents pour obtenir un passeport tunisien ?')">✈️ Passeport</button>
+          <button class="chip" onclick="sendQ('Comment renouveler ma carte CIN ?')">🪪 CIN</button>
+          <button class="chip" onclick="sendQ('Inscription université après le bac ?')">🎓 Université</button>
+          <button class="chip" onclick="sendQ('Créer une auto-entreprise en Tunisie ?')">💼 Auto-entreprise</button>
+          <button class="chip" onclick="sendQ('Documents pour permis de conduire ?')">🚗 Permis</button>
+          <button class="chip" onclick="sendQ('Comment obtenir un extrait de naissance ?')">📜 Naissance</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="messages" id="messages"></div>
+
+  </div>
+
+  <!-- Thinking panel (RAG steps) -->
+  <div class="rag-panel" id="ragPanel">
+    <div class="rag-header">
+      <div class="rag-spinner"></div>
+      <span>Processus RAG en cours</span>
+    </div>
+    <div class="rag-steps" id="ragSteps"></div>
+  </div>
+
+  <!-- Input -->
+  <div class="input-area">
+    <div class="input-wrap">
+      <div class="input-box" id="inputBox">
+        <textarea
+          id="userInput"
+          placeholder="Décrivez votre démarche administrative..."
+          rows="1"
+          onkeydown="handleKey(event)"
+          oninput="autoResize(this)"
+        ></textarea>
+        <button class="send-btn" id="sendBtn" onclick="sendMessage()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 20V4M12 4L6 10M12 4L18 10" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+      <p class="input-note">ClarifAI fournit des informations générales — vérifiez toujours auprès des organismes officiels.</p>
+    </div>
+  </div>
+
+</main>
+
+<!-- TTS bar (visible quand lecture active) -->
+<div class="tts-bar" id="ttsBar">
+  <div class="tts-bar-inner">
+    <div class="tts-waves">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <span class="tts-label">Lecture en cours...</span>
+    <button onclick="stopTTS()" class="tts-stop">⏹ Arrêter</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
