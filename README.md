@@ -203,7 +203,7 @@ Après modification, relancer `python setup_rag.py` pour régénérer la base.
 ## 👩‍💻 Auteure
 
 **Chaima Baraket**, projet d'IA générative, 2026
-🔗 [GitHub : @ichaima](https://github.com/ichaima) · [LinkedIn](https://www.linkedin.com/in/shaymabaraket/)
+🔗 [GitHub : @ichaima](https://github.com/ichaima) · [LinkedIn](https://www.linkedin.com/in/chaimabaraket/)
 
 ---
 
